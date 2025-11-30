@@ -1,0 +1,51 @@
+{
+  "name": "{{PROJECT_NAME}}",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "next": "14.2.0",
+    "react": "18.3.0",
+    "react-dom": "18.3.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "@supabase/ssr": "^0.1.0",
+    "zod": "^3.23.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0",
+    "lucide-react": "^0.350.0"{{#if HAS_FORMS}},
+    "react-hook-form": "^7.50.0",
+    "@hookform/resolvers": "^3.3.0"{{/if}}{{#if HAS_SHADCN}},
+    "class-variance-authority": "^0.7.0",
+    "@radix-ui/react-slot": "^1.0.0"{{/if}}{{#if HAS_STRIPE}},
+    "stripe": "^14.0.0",
+    "@stripe/stripe-js": "^3.0.0"{{/if}}{{#if HAS_CLAUDE}},
+    "@anthropic-ai/sdk": "^0.20.0"{{/if}}{{#if HAS_OPENAI}},
+    "openai": "^4.30.0"{{/if}}{{#if HAS_EMAIL}},
+    "resend": "^3.0.0"{{/if}}{{#if HAS_STREAMING}},
+    "ai": "^3.0.0"{{/if}}
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.0",
+    "prettier": "^3.2.0",
+    "prettier-plugin-tailwindcss": "^0.5.0",
+    "vitest": "^1.6.0",
+    "@testing-library/react": "^14.0.0",
+    "@playwright/test": "^1.42.0"
+  }
+}

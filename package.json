@@ -1,0 +1,72 @@
+{
+  "name": "create-codedlevel-app",
+  "version": "1.0.0",
+  "description": "CodedLevel's Web App/Agent Workflow - CLI for generating Claude Code-integrated Next.js projects",
+  "type": "module",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "create-codedlevel-app": "dist/cli/index.js",
+    "cla": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx cli/index.ts",
+    "start": "node dist/cli/index.js",
+    "test": "vitest",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint cli/**/*.ts",
+    "format": "prettier --write \"cli/**/*.ts\" \"templates/**/*.ts\""
+  },
+  "keywords": [
+    "cli",
+    "nextjs",
+    "saas",
+    "ai-agent",
+    "claude",
+    "claude-code",
+    "workflow",
+    "template",
+    "generator",
+    "supabase",
+    "typescript"
+  ],
+  "author": "CodedLevel",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haris-cl/codedlevel-workflow.git"
+  },
+  "homepage": "https://github.com/haris-cl/codedlevel-workflow#readme",
+  "bugs": {
+    "url": "https://github.com/haris-cl/codedlevel-workflow/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "figlet": "^1.7.0",
+    "fs-extra": "^11.2.0",
+    "handlebars": "^4.7.8",
+    "inquirer": "^9.2.23",
+    "ora": "^8.0.1",
+    "simple-git": "^3.25.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.5.8",
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.14.0",
+    "eslint": "^9.5.0",
+    "prettier": "^3.3.2",
+    "tsx": "^4.15.6",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}
